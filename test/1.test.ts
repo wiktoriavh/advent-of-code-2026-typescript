@@ -25,7 +25,7 @@ const EXAMPLE_1 = `57
 const RESULT_1 = "186276";
 
 const EXAMPLE_2 = EXAMPLE_1;
-const RESULT_2 = "31";
+const RESULT_2 = "193050";
 
 describe("Day 1", () => {
   test("Part 1", () => {
@@ -33,7 +33,7 @@ describe("Day 1", () => {
     expect(result.part1).toBe(RESULT_1);
   });
 
-  test.skip("Part 2", () => {
+  test("Part 2", () => {
     const result = solution(EXAMPLE_2);
     expect(result.part2).toBe(RESULT_2);
   });
