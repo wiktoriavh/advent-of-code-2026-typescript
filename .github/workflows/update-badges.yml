@@ -1,4 +1,6 @@
 name: Update AoC Badges 2026 🎄
+permissions:
+  contents: write
 on:
   push:
     branches:
@@ -7,7 +9,7 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
       - uses: joblo2213/aoc-badges-action@v3
         with:
           userid: ${{ secrets.AOC_USER_ID }}
