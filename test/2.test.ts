@@ -23,6 +23,6 @@ describe("Day 2", () => {
 
   test.each(RESULTS_2)("Part 2", (instruction: string, result: number) => {
     const output = solution(instruction);
-    expect(output.part1).toBe(result);
+    expect(output.part2).toBe(result);
   });
 });
