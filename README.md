@@ -1,6 +1,6 @@
 # Advent of Code 2026 TypeScript
 
-![](https://img.shields.io/badge/2026%20📅-orange) ![](https://img.shields.io/badge/Stars%20⭐-2-yellow) ![](https://img.shields.io/badge/Days%20completed-1-red)
+![](https://img.shields.io/badge/2026%20📅-orange) ![](https://img.shields.io/badge/Stars%20⭐-3-yellow) ![](https://img.shields.io/badge/Days%20completed-1-red)
 
 ## Badge workflow secrets
 
