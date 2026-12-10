@@ -14,7 +14,7 @@ const solutionPath = "../src/{{day}}.ts";
 export async function solveDay(day: number): Promise<Solution> {
   try {
     const input = await Bun.file(
-      inputPath.replace("{{day}}", String(day))
+      inputPath.replace("{{day}}", String(day)),
     ).text();
     const dayFunction = await import(
       solutionPath.replace("{{day}}", String(day))
@@ -45,7 +45,7 @@ async function runAllDays(): Promise<void> {
         const end = performance.now();
 
         days[day] = { ...result, time: end - start };
-      })
+      }),
     );
 
     Object.keys(days)
@@ -54,7 +54,7 @@ async function runAllDays(): Promise<void> {
       .forEach((day) => {
         const result = days[day];
         console.log(`🎄 Day ${day} 🎄 \x1b[90m[${result.time.toFixed(
-          2
+          2,
         )} ms]\x1b[0m
         Part 1: \x1b[32m${result.part1}\x1b[0m
         Part 2: \x1b[31m${result.part2}\x1b[0m`);
